@@ -23,31 +23,6 @@ This system is designed to handle bulk assignment while ensuring:
 - **IDE:** VS Code  
 
 
-## 🗂️ Project Structure
-
-bulk-order-assignment/
-│
-├── api/
-│   ├── assignments/
-│   │   └── get_results.php
-│   │
-│   ├── couriers/
-│   │   └── get_available.php
-│   │
-│   └── orders/
-│       ├── bulk_assign.php
-│       └── get_unassigned.php
-│
-├── config/
-│   └── database.php
-│
-├── database/
-│   ├── schema.sql
-│   └── sampleData.sql
-│
-└── readme.md
-
-
 ## Database Design
 
 ### Tables Used
@@ -133,4 +108,5 @@ Developed as part of a backend assignment to demonstrate:
 - Database design
 - API development
 - Bulk processing logic
+
 - Real-world system thinking
